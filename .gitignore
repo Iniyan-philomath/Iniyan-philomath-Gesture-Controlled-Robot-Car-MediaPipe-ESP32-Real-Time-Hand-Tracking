@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# MediaPipe model (large binary, download via README instructions)
+python/hand_landmarker.task
+
+# Arduino
+*.hex
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
